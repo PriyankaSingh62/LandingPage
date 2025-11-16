@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Gym - Transform Your Body, Transform Your Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>FitZone</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Body, Transform Your Life</h1>
+            <p class="hero-subtitle">Join the most advanced gym in town with state-of-the-art equipment, expert trainers, and a supportive community</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="2500">0</span>
+                    <span class="stat-label">Happy Members</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Expert Trainers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-label">Hours Access</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('pricing')">Start Free Trial</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('features')">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="equipment-showcase">
+                <div class="equipment-item">
+                    <div class="equipment-icon">🏋️‍♂️</div>
+                    <span>Dumbbells</span>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-icon">🚴‍♀️</div>
+                    <span>Exercise Bike</span>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-icon">🏃‍♂️</div>
+                    <span>Treadmill</span>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-icon">💪</div>
+                    <span>Weight Machines</span>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-icon">🧘‍♀️</div>
+                    <span>Yoga Mats</span>
+                </div>
+                <div class="equipment-item">
+                    <div class="equipment-icon">⚡</div>
+                    <span>HIIT Equipment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose FitZone?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏋️‍♂️</div>
+                    <div class="equipment-visual">
+                        <div class="equipment-bar"></div>
+                        <div class="equipment-weights"></div>
+                    </div>
+                    <h3>State-of-the-Art Equipment</h3>
+                    <p>Latest fitness machines and free weights from top brands</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <div class="equipment-visual trainer">
+                        <div class="trainer-icon">💪</div>
+                    </div>
+                    <h3>Expert Personal Trainers</h3>
+                    <p>Certified professionals to guide your fitness journey</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🕐</div>
+                    <div class="equipment-visual clock">
+                        <div class="clock-face">🕐</div>
+                    </div>
+                    <h3>24/7 Access</h3>
+                    <p>Work out whenever it fits your schedule</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧘</div>
+                    <div class="equipment-visual yoga">
+                        <div class="yoga-mat"></div>
+                    </div>
+                    <h3>Group Classes</h3>
+                    <p>Yoga, HIIT, spinning, and more included in membership</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚿</div>
+                    <div class="equipment-visual amenities">
+                        <div class="amenity-icons">
+                            <span>🚿</span>
+                            <span>🧖‍♀️</span>
+                        </div>
+                    </div>
+                    <h3>Premium Amenities</h3>
+                    <p>Clean locker rooms, showers, and sauna facilities</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <div class="equipment-visual app">
+                        <div class="app-screen"></div>
+                    </div>
+                    <h3>Mobile App</h3>
+                    <p>Track workouts, book classes, and stay motivated</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="pricing-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">Annual <span class="discount">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="29" data-annual="279">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Gym Access</li>
+                        <li>✓ Locker Rooms</li>
+                        <li>✓ Basic Equipment</li>
+                        <li>✗ Group Classes</li>
+                        <li>✗ Personal Training</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="selectPlan('basic')">Choose Plan</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="49" data-annual="469">49</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Everything in Basic</li>
+                        <li>✓ Group Classes</li>
+                        <li>✓ Personal Training (2 sessions)</li>
+                        <li>✓ Sauna Access</li>
+                        <li>✓ Nutrition Consultation</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectPlan('premium')">Choose Plan</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Elite</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="79" data-annual="759">79</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Everything in Premium</li>
+                        <li>✓ Unlimited Personal Training</li>
+                        <li>✓ Priority Class Booking</li>
+                        <li>✓ Guest Passes (2/month)</li>
+                        <li>✓ Premium Locker</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="selectPlan('elite')">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedule Section -->
+    <section class="class-schedule">
+        <div class="container">
+            <h2 class="section-title">Group Fitness Classes</h2>
+            <div class="schedule-filters">
+                <button class="filter-btn active" data-filter="all">All Classes</button>
+                <button class="filter-btn" data-filter="strength">Strength</button>
+                <button class="filter-btn" data-filter="cardio">Cardio</button>
+                <button class="filter-btn" data-filter="flexibility">Flexibility</button>
+                <button class="filter-btn" data-filter="hiit">HIIT</button>
+            </div>
+            <div class="schedule-grid">
+                <div class="class-card" data-category="cardio">
+                    <div class="class-time">6:00 AM</div>
+                    <div class="class-details">
+                        <h3>Spin Class</h3>
+                        <p>High-energy cycling workout</p>
+                        <span class="class-duration">45 min</span>
+                    </div>
+                    <div class="class-instructor">Sarah M.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+                <div class="class-card" data-category="strength">
+                    <div class="class-time">7:30 AM</div>
+                    <div class="class-details">
+                        <h3>Power Lifting</h3>
+                        <p>Build strength and muscle</p>
+                        <span class="class-duration">60 min</span>
+                    </div>
+                    <div class="class-instructor">Mike T.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+                <div class="class-card" data-category="flexibility">
+                    <div class="class-time">9:00 AM</div>
+                    <div class="class-details">
+                        <h3>Yoga Flow</h3>
+                        <p>Relaxing stretching session</p>
+                        <span class="class-duration">60 min</span>
+                    </div>
+                    <div class="class-instructor">Emma L.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+                <div class="class-card" data-category="hiit">
+                    <div class="class-time">12:00 PM</div>
+                    <div class="class-details">
+                        <h3>HIIT Blast</h3>
+                        <p>High-intensity interval training</p>
+                        <span class="class-duration">30 min</span>
+                    </div>
+                    <div class="class-instructor">Alex K.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+                <div class="class-card" data-category="cardio">
+                    <div class="class-time">5:30 PM</div>
+                    <div class="class-details">
+                        <h3>Zumba</h3>
+                        <p>Dance fitness party</p>
+                        <span class="class-duration">45 min</span>
+                    </div>
+                    <div class="class-instructor">Maria S.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+                <div class="class-card" data-category="strength">
+                    <div class="class-time">7:00 PM</div>
+                    <div class="class-details">
+                        <h3>Boxing Fitness</h3>
+                        <p>Cardio boxing workout</p>
+                        <span class="class-duration">45 min</span>
+                    </div>
+                    <div class="class-instructor">James R.</div>
+                    <button class="btn btn-outline btn-small">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Members Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"FitZone transformed my life! Lost 30 pounds in 6 months and feel stronger than ever."</p>
+                    <div class="member-info">
+                        <strong>Sarah Johnson</strong>
+                        <span>Premium Member</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The trainers are amazing and the community is so supportive. Best gym I've ever joined!"</p>
+                    <div class="member-info">
+                        <strong>Mike Chen</strong>
+                        <span>Elite Member</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"24/7 access is perfect for my busy schedule. The equipment is always clean and well-maintained."</p>
+                    <div class="member-info">
+                        <strong>Emily Davis</strong>
+                        <span>Basic Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Start Your Fitness Journey?</h2>
+            <p>Join thousands of members who have already transformed their lives</p>
+            <button class="btn btn-primary btn-large" onclick="scrollToSection('pricing')">Get Started Today</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Fitness Street<br>New York, NY 10001</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@fitzonegym.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕐 Hours</h3>
+                        <p>24/7 Gym Access<br>Office: Mon-Fri 6AM-10PM</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FitZone</h3>
+                    <p>Transform your body, transform your life. Join the best gym in town.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FitZone Gym. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
